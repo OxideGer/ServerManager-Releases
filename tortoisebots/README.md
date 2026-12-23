@@ -2,8 +2,6 @@
 
 <div align="center">
 
-![TortoiseBots Server Manager](images/banner.png)
-
 <img src="images/mascot.png" width="128" alt="">
 
 # TortoiseBots Server Manager
